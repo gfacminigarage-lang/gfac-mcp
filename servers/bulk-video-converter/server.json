@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.gfacminigarage-lang/bulk-video-converter",
+  "title": "Bulk Video Compressor & Converter",
+  "description": "Compress and convert video and audio by URL: MP4, WebM, GIF, MP3. Fit a size limit, cut, mute.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/gfacminigarage-lang/gfac-mcp",
+    "source": "github",
+    "subfolder": "servers/bulk-video-converter"
+  },
+  "websiteUrl": "https://apify.com/gfac/bulk-video-compressor-converter-mp4-mp3",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com?tools=gfac/bulk-video-compressor-converter-mp4-mp3",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Optional. 'Bearer <APIFY_TOKEN>'. Without it, the client signs in to Apify with OAuth.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
