@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.gfacminigarage-lang/korea-real-estate",
+  "title": "Korea Real Estate Prices (MOLIT)",
+  "description": "Official South Korea real estate sale and rent prices (MOLIT) by district, as clean English JSON.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/gfacminigarage-lang/gfac-mcp",
+    "source": "github",
+    "subfolder": "servers/korea-real-estate"
+  },
+  "websiteUrl": "https://apify.com/gfac/korea-real-estate-transactions",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com?tools=gfac/korea-real-estate-transactions",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Optional. 'Bearer <APIFY_TOKEN>'. Without it, the client signs in to Apify with OAuth.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
